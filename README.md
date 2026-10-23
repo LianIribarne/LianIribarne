@@ -1,7 +1,5 @@
 <div align="center">
   
-<img src="https://github.com/LianIribarne/LianIribarne/blob/main/banner.png" alt="banner" height="450">
-  
 # Desarrollador Backend
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-B503C3?style=for-the-badge)](https://lianiribarne.vercel.app/)
