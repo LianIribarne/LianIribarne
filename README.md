@@ -2,6 +2,8 @@
   
 # Desarrollador Backend
 
+![Banner](./assets/banner.gif)
+
 [![Portfolio](https://img.shields.io/badge/Portfolio-B503C3?style=for-the-badge)](https://lianiribarne.vercel.app/)
 
 ## Sobre mí
