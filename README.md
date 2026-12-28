@@ -4,10 +4,10 @@
   
 # Desarrollador Backend
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-B503C3?style=for-the-badge)](https://lianiribarne.vercel.app/)
-
 ## Sobre mí
 Técnico Universitario en Programación
+
+[![Portfolio](https://img.shields.io/badge/Portfolio-B503C3?style=for-the-badge)](https://lianiribarne.vercel.app/)
 
 ## Capacidades Tecnologícas
 
