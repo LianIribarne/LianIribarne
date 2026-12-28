@@ -3,7 +3,6 @@
 # Desarrollador Backend
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-B503C3?style=for-the-badge)](https://lianiribarne.vercel.app/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://linkedin.com/in/lian-iribarne)
 
 ## Sobre mí
 Técnico Universitario en Programación
