@@ -1,8 +1,8 @@
 <div align="center">
-  
-# Desarrollador Backend
 
 ![Banner](./assets/banner.gif)
+  
+# Desarrollador Backend
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-B503C3?style=for-the-badge)](https://lianiribarne.vercel.app/)
 
