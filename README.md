@@ -1,6 +1,6 @@
 <div align="center">
 
-![Banner1](./assets/banner.gif)
+![Banner](./assets/banner1.gif)
   
 # Desarrollador Backend
 
